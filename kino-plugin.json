@@ -1,7 +1,7 @@
 {
   "id": "seriesflix",
   "name": "Seriesflix",
-  "version": "1.3.11",
+  "version": "1.4.0",
   "apiVersion": 31,
   "entry": "plugin.js",
   "icon": "icon.png",
@@ -152,7 +152,7 @@
   },
   "signature": {
     "authorKey": "6693946bd5c56196960959c4b9665fad5094374bcb85ddb282f8bf762c835263",
-    "value": "72f832a11c0a60a1d93335380a548a72e38781d6b6ba568319a0ee9f86f3a51efea7f67a0dce42385727d49b36c639dc23fe290ebfc42d7ab50b19da03c4ce0f"
+    "value": "0b7087880aa17ecb384abd6277d9ce34a9a6f111f2643834e7b0e138c488d11af75bbee3f755bc7545bd3b709fd4e551f3292c1aa1fd866bdc211612363f2d03"
   },
   "bundles": [
     "xuper-plugin/kino-plugin-kino-resolver"
