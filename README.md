@@ -1,14 +1,15 @@
 # Seriesflix — plugin de Kino
 
-**Series** en latino, castellano o subtituladas, a través de [Seriesflix](https://seriesflixhd.pw), con el catálogo de TMDB.
-Necesita Kino 0.9.55 o posterior. Solo series: el sitio no tiene películas.
+**Series** en latino, castellano o subtituladas, a través de [Seriesflix](https://seriesflixhd.boats), con el catálogo de TMDB.
+Necesita Kino 0.9.93 o posterior. Solo series: el sitio no tiene películas.
 
-Es la misma fuente que el plugin **Latino** trae entre las suyas (`src/sources/seriesflix.js` allá); este plugin va solo, con sus
-propios extractores (nupload y Voe).
+Es la misma fuente que el plugin **Latino** trae entre las suyas (`src/sources/seriesflix.js` allá); este plugin va solo.
+Los servidores los abre **Kino Resolver** (`xuper-plugin/kino-plugin-kino-resolver`): mientras falte, la pantalla muestra el botón para
+instalarlo y no reproduce nada.
 
 ## Instalar
 
-En Kino: **Plugins ▸ Agregar un plugin ▸ Kino**, y pega la dirección de este repositorio.
+En Kino: **Plugins ▸ Agregar plugins ▸ +** (en la TV, **Ajustes ▸ Plugins ▸ +**), y pega la dirección de este repositorio.
 
 ## Qué trae
 
@@ -25,11 +26,10 @@ En Kino: **Plugins ▸ Agregar un plugin ▸ Kino**, y pega la dirección de est
 
 ## Notas
 
-- **El sitio cambió de dirección:** `seriesflixhd.casa` y `seriesflixhd.best` ahora redirigen a `seriesflixhd.pw`. Este plugin
-  declara los tres, porque Kino revisa cada salto de una redirección.
-- **Voe** sirve el video desde un dominio que cambia; se abre pidiéndolo directamente (por eso el manifest pide `fetchHosts: "any"`)
-  o, si no, con el navegador oculto de Kino (`browser`). Kino muestra ambos en rojo al instalar, igual que
-  `streamHosts: "any"`, que cubre los CDN a los que redirigen los reproductores.
+- **El sitio cambia de dirección:** hoy es `seriesflixhd.boats`. Las anteriores (`.pw`, `.casa` y `.best`) siguen declaradas, porque Kino
+  revisa cada salto de una redirección.
+- Si Kino Resolver no puede con un servidor, el plugin lo intenta en el navegador oculto de Kino (el manifest pide `browser`; se muestra en
+  rojo al instalar), igual que `fetchHosts: "any"` y `streamHosts: "any"`, que cubren los servidores que cambian de dominio.
 - Para encontrar la serie en el sitio se usan sus nombres en TMDB (es-MX, es-ES, original e inglés) y su año, que se guardan 7 días.
   Otra serie con el mismo nombre se descarta por el año.
 - Que haya o no un episodio depende del sitio, no del plugin.
